@@ -8,7 +8,7 @@ the CSV all follow the filters. Docket IDs link to the docket on regulations.gov
 
 ## Where the data comes from
 
-Counts come from the [spicy-regs](https://r2.spicy-regs.dev) mirror of the regulations.gov API,
+Counts come from the [spicy-regs](https://data.spicy-regs.dev) mirror of the regulations.gov API,
 cross-checked against [Mirrulations](https://github.com/MoravianUniversity/mirrulations). Two
 parquet files: `comments_index.parquet`, one row per docket per month with a count, and
 `dockets.parquet` for titles and types. `build_data.py` joins them and writes what the site loads;
