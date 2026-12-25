@@ -26,7 +26,7 @@ from datetime import date
 
 import duckdb
 
-SPICY = "https://r2.spicy-regs.dev"
+SPICY = "https://data.spicy-regs.dev"
 
 # Row shape. Lives in the filename and in the payload so a stale cached app.js
 # 404s instead of reading new rows at old offsets -- which is how a shape change
